@@ -4,7 +4,7 @@ This is a Python/Django/Bootstrap application that is a prototype CMS BlueButton
 
 This project is in active development as part of the US Department of Health and Human Services Entrepreneur-In-Residence program. 
 
-BLueButtonOnFHIR: `#BBOnFHIR`
+BlueButtonOnFHIR: `#BBOnFHIR`
 
 `#BBOnFHIR` enables a beneficiary to create device accounts with unique usernames and passwords. These accounts provide access to a machine-readable RESTAPI. (The REST API is currently being built).
 
