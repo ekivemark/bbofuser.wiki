@@ -6,7 +6,7 @@ This project is in active development as part of the US Department of Health and
 
 BLueButtonOnFHIR: `#BBOnFHIR`
 
-#BBOnFHIR enables a beneficiary to create device accounts with unique usernames and passwords. These accounts provide access to a machine-readable RESTAPI. (The REST API is currently being built).
+`#BBOnFHIR` enables a beneficiary to create device accounts with unique usernames and passwords. These accounts provide access to a machine-readable RESTAPI. (The REST API is currently being built).
 
 The Plan is to present CMS BlueButton claims data for beneficiaries using the ExplanationOfBenefit (EOB) FHIR Profile. The EOB FHIR Profile is being defined in conjunction with the FHIR Financial Management Work Group.
 
